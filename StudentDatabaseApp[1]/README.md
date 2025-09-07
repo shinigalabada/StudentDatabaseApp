@@ -14,7 +14,7 @@ This is a console application that manages student records using Java and MySQL.
    );
    ```
 
-2. Download the MySQL Connector/J from the official MySQL website and place the JAR inside `lib/` folder:  
+2. **Download the MySQL Connector/J** from the official MySQL website and place the JAR inside `lib/` folder:  
    
 
 3. **Update DB credentials** in `src/StudentDatabaseApp.java` if needed:
@@ -39,8 +39,8 @@ This is a console application that manages student records using Java and MySQL.
 - Delete student  
 
 ##  Notes
-- Works with Java 8 or later
+- Works with **Java 8** or **later**
 - Tested on **Java 11** + **MySQL 8**  
 - Uses JDBC `PreparedStatement` and exception handling  
 
-###index = s16691
+###**index = s16691**
